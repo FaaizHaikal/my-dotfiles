@@ -7,8 +7,8 @@ return {
 
   -- Apps
   terminal                   = "foot",
-  browser                    = "firefox",
-  editor                     = "zeditor",
+  browser                    = "zen-browser-bin",
+  editor                     = "code",
   fileExplorer               = "thunar",
   audioSettings              = "pavucontrol",
 
